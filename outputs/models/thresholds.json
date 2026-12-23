@@ -1,0 +1,30 @@
+{
+  "naive_bayes": {
+    "default": 0.5,
+    "recall": 0.527852483463639
+  },
+  "naive_bayes_gauss": {
+    "default": 0.5,
+    "recall": 0.5283978958157656
+  },
+  "logreg": {
+    "default": 0.5,
+    "recall": 0.5016785516003011
+  },
+  "mlp": {
+    "default": 0.5,
+    "recall": 0.5110775828361511
+  },
+  "rf": {
+    "default": 0.5,
+    "recall": 0.502588052542525
+  },
+  "sk_lr": {
+    "default": 0.5,
+    "recall": 0.5031899766317106
+  },
+  "majority": {
+    "default": 0.5,
+    "recall": 0.5
+  }
+}

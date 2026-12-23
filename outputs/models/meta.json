@@ -1,0 +1,30 @@
+{
+  "base_rate": 0.68728,
+  "n_train": 35000,
+  "target_recall": 0.9,
+  "best_model": "naive_bayes",
+  "test_auc": {
+    "naive_bayes": 0.7698535573227789,
+    "naive_bayes_gauss": 0.7456274288156659,
+    "logreg": 0.7356566928706662,
+    "mlp": 0.7645463045942846,
+    "rf": 0.7654205293664429,
+    "sk_lr": 0.7356490013798369,
+    "majority": 0.5
+  },
+  "test_recall_at_thr": {
+    "naive_bayes": 0.89988358556461,
+    "naive_bayes_gauss": 0.9000776096235933,
+    "logreg": 0.8963911525029103,
+    "mlp": 0.89988358556461,
+    "rf": 0.9024058983313931,
+    "sk_lr": 0.8963911525029103,
+    "majority": 1.0
+  },
+  "train_seconds": {
+    "naive_bayes": 0.02187371253967285,
+    "naive_bayes_gauss": 0.024570941925048828,
+    "logreg": 0.5365438461303711,
+    "mlp": 10.078861713409424
+  }
+}

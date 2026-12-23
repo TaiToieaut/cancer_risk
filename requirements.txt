@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+torch
+scikit-learn   # chỉ dùng làm mô hình đối chứng (baseline)
+streamlit      # chỉ cần nếu chạy giao diện app.py
+ultralytics>=8.3
+pillow
